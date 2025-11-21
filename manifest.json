@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Local PDF Viewer",
+  "description": "Load and preview any PDF directly from the extension popup.",
+  "version": "0.1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open PDF"
+  }
+}

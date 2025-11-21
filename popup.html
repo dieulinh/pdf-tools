@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Local PDF Viewer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Load a PDF</h1>
+    <label class="file-label">
+      <span>Select a PDF file</span>
+      <input id="fileInput" type="file" accept="application/pdf" />
+    </label>
+    <p class="hint">The file never leaves your device. It is rendered locally inside the popup.</p>
+    <section id="viewer" class="viewer hidden">
+      <header>
+        <span id="fileName"></span>
+        <button id="clearBtn" type="button">Clear</button>
+      </header>
+      <div class="controls">
+        <label for="deleteInput">Delete page</label>
+        <div class="controls-row">
+          <input id="deleteInput" type="number" min="1" step="1" />
+          <button id="deleteBtn" type="button" disabled>Delete</button>
+        </div>
+        <p id="pageCount" class="page-count"></p>
+      </div>
+      <iframe id="pdfFrame" title="PDF preview"></iframe>
+    </section>
+  </main>
+  <script src="lib/pdf-lib.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
